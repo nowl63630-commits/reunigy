@@ -1,0 +1,5 @@
+{
+  "name": "Reunify",
+  "description": "A sentimental photo editing tool that uses Gemini to merge childhood and adulthood photos into a heartwarming embrace.",
+  "requestFramePermissions": []
+}
